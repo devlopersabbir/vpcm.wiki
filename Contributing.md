@@ -25,6 +25,7 @@ VPSM follows **Clean Architecture** patterns to decouple business logic from fra
 ## Local Development Workflow
 
 ### 1. Build and Run
+
 We use a simple `Makefile` to automate builds and configuration setup.
 
 ```bash
@@ -42,7 +43,9 @@ make install
 ```
 
 ### 2. Testing Configuration
+
 To test changes against config files, you can initialize a local test workspace and run:
+
 ```bash
 ./bin/vpsm config init
 ```
